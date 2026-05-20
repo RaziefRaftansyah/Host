@@ -1,0 +1,205 @@
+/* Portfolio page background and shell. */
+body[data-page="portfolio"] {
+    background:
+        radial-gradient(circle at top left, rgba(34, 211, 238, 0.14), transparent 26rem),
+        radial-gradient(circle at top right, rgba(251, 191, 36, 0.12), transparent 24rem),
+        #020617;
+}
+
+.site-shell {
+    @apply relative overflow-hidden bg-slate-950 text-slate-100;
+}
+
+/* Decorative background orbs used around the hero section. */
+.hero-orb {
+    @apply absolute h-72 w-72 rounded-full bg-cyan-400/10 blur-3xl;
+}
+
+.hero-orb-secondary {
+    @apply bg-amber-300/10;
+}
+
+/* Reusable label style for public portfolio sections. */
+.section-label {
+    @apply inline-flex items-center rounded-full border border-white/10 bg-white/5 px-4 py-2 text-xs font-semibold uppercase tracking-[0.28em] text-cyan-200;
+}
+
+/* Navigation link states managed by the portfolio page script. */
+.nav-link-site {
+    @apply text-sm font-medium text-slate-300 transition hover:text-white;
+}
+
+.nav-link-site.is-active {
+    @apply text-white;
+}
+
+/* Sticky navbar visual change when the page starts scrolling. */
+[data-portfolio-nav].is-scrolled {
+    @apply bg-slate-950/95 shadow-[0_18px_60px_rgba(2,6,23,0.32)];
+}
+
+/* Glassmorphism panel shared by hero metrics and project preview wrapper. */
+.glass-panel {
+    @apply rounded-[2rem] border border-white/10 bg-white/[0.06] p-5 shadow-[0_24px_80px_rgba(2,6,23,0.35)] backdrop-blur-xl;
+}
+
+/* Hero photo container that replaces the previous studio snapshot card. */
+.hero-photo-card {
+    min-height: 42rem;
+}
+
+.hero-photo-image {
+    @apply h-full min-h-[34rem] w-full rounded-[1.75rem] object-cover object-center;
+}
+
+.hero-photo-fallback {
+    @apply flex min-h-[34rem] flex-col justify-end rounded-[1.75rem] border border-dashed border-white/15 bg-slate-900/70 p-8;
+}
+
+.hero-photo-meta {
+    @apply absolute bottom-8 left-8 right-8 rounded-[1.5rem] border border-white/10 bg-slate-950/55 p-5 shadow-[0_20px_45px_rgba(2,6,23,0.35)] backdrop-blur-lg;
+}
+
+/* Public project cards pulled from the database. */
+.project-card {
+    @apply rounded-[2rem] border border-white/10 bg-slate-900/65 p-6 shadow-[0_24px_80px_rgba(2,6,23,0.28)] backdrop-blur-xl transition duration-300 hover:-translate-y-1 hover:border-cyan-300/20 hover:bg-slate-900/75;
+}
+
+.project-card-thumbnail {
+    @apply mb-5 aspect-[16/10] w-full rounded-[1.5rem] object-cover object-center;
+}
+
+/* Small info strip that hints project details are available in the modal. */
+.project-media-hint {
+    @apply flex justify-start;
+}
+
+/* Dedicated trigger button for opening the project detail modal. */
+.project-detail-trigger {
+    @apply inline-flex items-center justify-center rounded-full border border-cyan-300/20 bg-cyan-400/10 px-5 py-3 text-sm font-semibold text-cyan-100 transition hover:border-cyan-300/35 hover:bg-cyan-400/15;
+}
+
+/* Scroll lock used while the shared project modal is open. */
+body[data-page="portfolio"].is-modal-open {
+    overflow: hidden;
+}
+
+/* Overlay container that keeps project gallery hidden until a card is opened. */
+.project-modal {
+    @apply pointer-events-none fixed inset-0 z-[70] px-4 py-6 opacity-0 transition duration-200 sm:px-6 lg:px-8;
+    visibility: hidden;
+}
+
+.project-modal.is-active {
+    @apply pointer-events-auto opacity-100;
+    visibility: visible;
+}
+
+.project-modal-backdrop {
+    @apply absolute inset-0 bg-slate-950/80 backdrop-blur-md;
+}
+
+.project-modal-panel {
+    @apply relative mx-auto max-w-5xl overflow-hidden rounded-[2rem] border border-white/10 bg-slate-950/95 shadow-[0_32px_120px_rgba(2,6,23,0.6)];
+    max-height: calc(100vh - 3rem);
+}
+
+.project-modal-scroll {
+    max-height: calc(100vh - 3rem);
+    @apply overflow-y-auto;
+}
+
+.project-modal-close {
+    @apply absolute right-4 top-4 z-10 inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/10 bg-slate-950/70 text-white transition hover:bg-slate-900;
+}
+
+.project-modal-content {
+    @apply grid gap-6 p-5 sm:p-6 lg:grid-cols-[1.05fr_0.95fr] lg:p-8;
+}
+
+.project-modal-cover {
+    @apply aspect-[16/10] w-full rounded-[1.5rem] border border-white/10 bg-slate-900 object-cover object-center;
+}
+
+.project-modal-gallery {
+    @apply grid grid-cols-2 gap-3 sm:grid-cols-3;
+}
+
+/* Clickable thumbnail buttons that swap the main project preview image. */
+.project-modal-gallery-button {
+    @apply overflow-hidden rounded-2xl border border-white/10 bg-slate-900/70 transition duration-200 hover:-translate-y-0.5 hover:border-cyan-300/30;
+}
+
+.project-modal-gallery-button.is-active {
+    @apply border-cyan-300/50 ring-2 ring-cyan-300/20;
+}
+
+.project-modal-gallery-image {
+    @apply aspect-square w-full object-cover object-center;
+}
+
+.project-modal-empty {
+    @apply rounded-[1.5rem] border border-dashed border-white/10 bg-white/[0.03] px-4 py-5 text-sm leading-7 text-slate-400;
+}
+
+.project-modal-body {
+    @apply self-start;
+}
+
+/* Skills grid cards used in the programming expertise section. */
+.skill-card {
+    @apply rounded-[2rem] border border-white/10 bg-white/[0.04] p-6 shadow-[0_16px_50px_rgba(2,6,23,0.25)] backdrop-blur-xl transition duration-300 hover:-translate-y-1 hover:border-white/20;
+}
+
+/* Footer contact cards for primary outreach methods. */
+.contact-card {
+    @apply flex items-center justify-between gap-4 rounded-[1.75rem] border border-white/10 bg-white/[0.04] px-5 py-5 transition duration-300 hover:-translate-y-1 hover:border-cyan-300/20 hover:bg-white/[0.07];
+}
+
+/* Entrance animation for major public content blocks. */
+.animate-fade-up {
+    animation: fade-up 0.75s ease-out both;
+}
+
+/* Shared stagger helpers replace the previous inline animation delays. */
+.reveal-delay-1 {
+    animation-delay: 120ms;
+}
+
+.reveal-delay-2 {
+    animation-delay: 200ms;
+}
+
+.reveal-delay-3 {
+    animation-delay: 280ms;
+}
+
+.reveal-delay-4 {
+    animation-delay: 360ms;
+}
+
+.reveal-delay-5 {
+    animation-delay: 440ms;
+}
+
+.reveal-delay-6 {
+    animation-delay: 520ms;
+}
+
+@keyframes fade-up {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .animate-fade-up {
+        animation: none !important;
+    }
+}

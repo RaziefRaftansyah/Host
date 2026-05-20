@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Shared base rules used by every page entry. */
+@layer base {
+    html {
+        scroll-behavior: smooth;
+    }
+
+    [x-cloak] {
+        display: none !important;
+    }
+
+    ::selection {
+        @apply bg-amber-300 text-slate-950;
+    }
+}
+
+/* Shared UI tokens that are reused by public pages and admin pages. */
+@layer components {
+    .btn-brand {
+        @apply inline-flex items-center gap-2 rounded-full bg-cyan-300 px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-cyan-200;
+    }
+
+    .btn-muted {
+        @apply inline-flex items-center gap-2 rounded-full border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-slate-800 transition hover:border-slate-400 hover:bg-slate-50;
+    }
+
+    .auth-shell {
+        @apply flex min-h-screen items-center justify-center px-4 py-8;
+        background:
+            radial-gradient(circle at top left, rgba(34, 211, 238, 0.1), transparent 24rem),
+            radial-gradient(circle at bottom right, rgba(251, 191, 36, 0.08), transparent 22rem);
+    }
+
+    .auth-card {
+        @apply w-full max-w-md overflow-hidden rounded-[2rem] border border-slate-200 bg-slate-50 px-7 py-7 shadow-[0_28px_90px_rgba(2,6,23,0.55)];
+    }
+}
+
+/* Shared typography helpers. */
+@layer utilities {
+    .text-balance {
+        text-wrap: balance;
+    }
+
+    .font-display {
+        font-family: "DM Serif Display", ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    ::before,
+    ::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}

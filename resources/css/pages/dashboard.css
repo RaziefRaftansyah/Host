@@ -1,0 +1,43 @@
+/* Shared surface cards used across the Breeze dashboard pages. */
+.admin-card {
+    @apply rounded-[2rem] border border-slate-200/80 bg-white/90 shadow-[0_18px_70px_rgba(15,23,42,0.08)] backdrop-blur-xl;
+}
+
+/* Compact stat cards shown at the top of the dashboard. */
+.admin-stat-card {
+    @apply rounded-[2rem] border border-slate-200/80 bg-white/90 p-6 shadow-[0_18px_70px_rgba(15,23,42,0.08)] backdrop-blur-xl;
+}
+
+/* Form inputs used to create and edit portfolio projects. */
+.admin-input {
+    @apply mt-2 block w-full rounded-2xl border-slate-200 bg-white px-4 py-3 text-sm text-slate-900 placeholder:text-slate-400 focus:border-cyan-500 focus:ring-cyan-500;
+}
+
+/* File upload control used for thumbnail and gallery project media. */
+.admin-file-input {
+    @apply mt-2 block w-full rounded-2xl border border-dashed border-slate-300 bg-slate-50 px-4 py-3 text-sm text-slate-700 file:mr-4 file:rounded-xl file:border-0 file:bg-slate-900 file:px-4 file:py-2 file:text-sm file:font-semibold file:text-white hover:file:bg-slate-800;
+}
+
+/* Surface for current media previews inside the project form. */
+.admin-media-panel {
+    @apply rounded-[1.5rem] border border-slate-200 bg-slate-50 p-4;
+}
+
+/* Main thumbnail preview shown in the admin list and edit form. */
+.admin-preview-image,
+.admin-project-thumbnail {
+    @apply aspect-[16/10] w-full rounded-[1.5rem] object-cover object-center;
+}
+
+.admin-project-thumbnail {
+    @apply mb-5 max-w-xl border border-slate-200;
+}
+
+/* Compact project gallery previews shown as a small image grid. */
+.admin-gallery-grid {
+    @apply grid grid-cols-3 gap-3;
+}
+
+.admin-gallery-image {
+    @apply aspect-square w-full rounded-2xl object-cover object-center;
+}
