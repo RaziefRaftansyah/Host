@@ -2,7 +2,7 @@
 
 return [
     'brand' => 'Razief',
-    'role' => 'Laravel & Web Developer',
+    'role' => 'Web Developer',
     'headline' => 'razief raftransyah',
     'summary' => 'Siswa SMK TI Airlangga generasi ke-24 yang berfokus pada pengembangan web full-stack dan tertarik mempelajari teknologi baru.',
     'location' => 'Kalimantan Timur, Samarinda',
@@ -29,17 +29,17 @@ return [
         [
             'title' => 'Backend Development',
             'description' => 'Fondasi aplikasi yang stabil untuk fitur bisnis, autentikasi, dan pengelolaan data.',
-            'items' => ['Laravel 13', 'PHP 8.3', 'REST API', 'MySQL / SQLite', 'Authentication', 'Validation'],
+            'items' => ['Backend Architecture', 'API Design', 'Data Modeling', 'Database Management', 'Authentication Flow', 'Input Validation'],
         ],
         [
             'title' => 'Frontend Experience',
             'description' => 'Antarmuka yang bersih, responsif, dan tetap ringan di berbagai ukuran layar.',
-            'items' => ['Blade', 'Tailwind CSS', 'Alpine.js', 'Responsive Layout', 'UI Animation', 'Accessibility'],
+            'items' => ['Interface Design', 'Responsive Layout', 'State Interaction', 'UI Animation', 'Accessibility', 'Component-based UI'],
         ],
         [
             'title' => 'Workflow & Delivery',
             'description' => 'Pengerjaan yang rapi dari setup proyek sampai deployment dan perawatan fitur.',
-            'items' => ['Vite', 'Git Workflow', 'CRUD Dashboard', 'Testing Dasar', 'Performance Mindset', 'Maintainable Code'],
+            'items' => ['Build Pipeline', 'Git Workflow', 'CRUD Dashboard', 'Testing Dasar', 'Performance Mindset', 'Maintainable Code'],
         ],
     ],
 ];

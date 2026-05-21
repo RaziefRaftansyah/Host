@@ -1,0 +1,21 @@
+[21-May-2026 01:26:07 UTC] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.3.0". You are running 8.2.30. in /home/dolhjjvo/Host/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/dolhjjvo/Host/vendor/composer/autoload_real.php(25): require()
+#1 /home/dolhjjvo/Host/vendor/autoload.php(22): ComposerAutoloaderInitb5d5eeaf14f21ac26e9de5f454d95787::getLoader()
+#2 /home/dolhjjvo/Host/artisan(10): require('/home/dolhjjvo/...')
+#3 {main}
+  thrown in /home/dolhjjvo/Host/vendor/composer/platform_check.php on line 22
+[21-May-2026 01:28:15 UTC] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.3.0". You are running 8.2.30. in /home/dolhjjvo/Host/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/dolhjjvo/Host/vendor/composer/autoload_real.php(25): require()
+#1 /home/dolhjjvo/Host/vendor/autoload.php(22): ComposerAutoloaderInitb5d5eeaf14f21ac26e9de5f454d95787::getLoader()
+#2 /home/dolhjjvo/Host/artisan(10): require('/home/dolhjjvo/...')
+#3 {main}
+  thrown in /home/dolhjjvo/Host/vendor/composer/platform_check.php on line 22
+[21-May-2026 01:28:44 UTC] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.3.0". You are running 8.2.30. in /home/dolhjjvo/Host/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/dolhjjvo/Host/vendor/composer/autoload_real.php(25): require()
+#1 /home/dolhjjvo/Host/vendor/autoload.php(22): ComposerAutoloaderInitb5d5eeaf14f21ac26e9de5f454d95787::getLoader()
+#2 /home/dolhjjvo/Host/artisan(10): require('/home/dolhjjvo/...')
+#3 {main}
+  thrown in /home/dolhjjvo/Host/vendor/composer/platform_check.php on line 22

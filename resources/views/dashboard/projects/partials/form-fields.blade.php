@@ -106,7 +106,7 @@
             type="text"
             class="admin-input"
             :value="old('stack', isset($project) ? collect($project->stack)->implode(', ') : '')"
-            placeholder="Laravel, Tailwind CSS, Alpine.js"
+            placeholder="Backend API, Responsive UI, Relational Database"
         />
         <p class="mt-2 text-xs text-slate-500">Pisahkan teknologi dengan koma.</p>
         <x-input-error :messages="$errors->get('stack')" class="mt-2" />

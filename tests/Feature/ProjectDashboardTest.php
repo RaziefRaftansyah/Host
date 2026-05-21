@@ -20,7 +20,7 @@ test('verified users can create projects from dashboard', function () {
         ->post('/projects', [
             'title' => 'SaaS Analytics Dashboard',
             'summary' => 'Dashboard internal untuk memantau performa kampanye secara real-time.',
-            'stack' => 'Laravel, Tailwind CSS, Alpine.js',
+            'stack' => 'Backend API, Responsive UI, Relational Database',
             'thumbnail' => $thumbnail,
             'gallery_images' => $galleryImages,
             'live_url' => 'https://example.com/demo',
@@ -38,7 +38,7 @@ test('verified users can create projects from dashboard', function () {
 
     $project = Project::first();
 
-    expect($project?->stack)->toBe(['Laravel', 'Tailwind CSS', 'Alpine.js']);
+    expect($project?->stack)->toBe(['Backend API', 'Responsive UI', 'Relational Database']);
     expect($project?->thumbnail_path)->not->toBeNull();
     expect($project?->gallery_images)->toHaveCount(2);
 

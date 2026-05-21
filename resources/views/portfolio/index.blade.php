@@ -61,7 +61,7 @@
                     <div class="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
                         <div>
                             <p class="section-label">Project Preview</p>
-                            <h2 class="mt-4 font-display text-3xl text-white sm:text-4xl">Project pilihan yang tampil langsung dari dashboard</h2>
+                            <h2 class="mt-4 font-display text-3xl text-white sm:text-4xl">Project Saya</h2>
                         </div>
                         @auth
                             <a href="{{ route('dashboard') }}" class="btn-muted border-white/15 bg-white/5 text-white hover:bg-white/10">
@@ -80,7 +80,7 @@
                         @empty
                             <div class="project-card lg:col-span-2">
                                 <p class="text-xs uppercase tracking-[0.28em] text-cyan-200">Belum ada project</p>
-                                <h3 class="mt-3 text-2xl font-semibold text-white">Tambahkan project pertama dari dashboard Breeze.</h3>
+                                <h3 class="mt-3 text-2xl font-semibold text-white">Tambahkan project pertama dari dashboard admin.</h3>
                                 <p class="mt-4 max-w-2xl text-sm leading-7 text-slate-300">
                                     Setelah login, buka dashboard lalu isi nama project, ringkasan, stack, dan link demo atau repository. Project unggulan akan otomatis muncul di area ini.
                                 </p>
@@ -106,11 +106,11 @@
         <section id="keahlian" class="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
             <div class="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
                 <div>
-                    <p class="section-label">Keahlian Programming</p>
+                    <p class="section-label">Keahlian Pengembangan</p>
                     <h2 class="mt-4 font-display text-3xl text-white sm:text-4xl">Teknologi yang saya pakai untuk membangun produk web yang siap jalan.</h2>
                 </div>
                 <p class="max-w-xl text-sm leading-7 text-slate-300">
-                    Fokus utamanya ada pada Laravel, UI yang responsif, dan workflow pengembangan yang mudah dirawat saat project bertambah besar.
+                    Fokus utamanya ada pada arsitektur aplikasi yang rapi, antarmuka yang responsif, dan workflow pengembangan yang mudah dirawat saat project bertambah besar.
                 </p>
             </div>
 
@@ -150,7 +150,7 @@
             </div>
 
             <div class="mt-10 border-t border-white/10 pt-6 text-sm text-slate-400">
-                <p>&copy; {{ now()->year }}. Dibangun dengan Laravel.</p>
+                <p>&copy; {{ now()->year }}. Dibangun dengan stack web modern.</p>
             </div>
         </div>
     </footer>
